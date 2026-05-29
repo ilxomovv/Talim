@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UZBDEV - Biz haqimizda</title>
+    <link rel="stylesheet" href="../page/style-tezkor-javoblar/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-graduation-cap ilxomovv"></i>
+        <h1 class="font-kere">UZBDEV</h1>
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <div class="link" id="navLinks">
+        <a href="../index.html">Bosh Sahifa</a>
+        <a href="../page/online-kurs.html">Online Kurslar</a>
+        <a href="../page/about.html">Biz haqimizda</a>
+        <a href="#">Yangiliklar</a>
+        <a href="#">Test Topshiriqlar</a>
+      </div>
+    </nav>
+    <script>
+      document
+        .querySelector(".center-node")
+        .addEventListener("mouseover", function () {
+          this.style.transform = "scale(1.1)";
+          this.style.transition = "0.3s";
+        });
+
+      document
+        .querySelector(".center-node")
+        .addEventListener("mouseout", function () {
+          this.style.transform = "scale(1)";
+        });
+      function toggleMenu() {
+        const navLinks = document.getElementById("navLinks");
+        navLinks.classList.toggle("show");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UZBDEV - Online Kurslar</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="shortcut icon" href="../img/new.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cloudflare.com" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-graduation-cap ilxomovv"></i>
+        <h1 class="font-kere nimaligi">UZBDEV</h1>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html">Bosh Sahifa</a>
+        <a href="../page/online-kurs.html">Online Kurslar</a>
+        <a href="../page/about.html">Tezkor javoblar</a>
+        <a href="#">Yangiliklar</a>
+        <a href="#">Test Topshiriqlar</a>
+      </div>
+      <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+    <section>
+      <section class="tepa">
+        <h1>Dasturlash tillari</h1>
+        <p>Kerakli yo'nalishni tanlang va o'rganishni hoziroq boshlang</p>
+        <section class="search-section">
+          <div class="search-container">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Dasturlash tili yoki texnologiyani qidiring..."
+              onkeyup="searchCards()"
+            />
+          </div>
+        </section>
+      </section>
+
+      <div class="card-container">
+        <div class="card">
+          <div class="card-content">
+            <h2>JavaScript</h2>
+            <p>Frontend va zamonaviy veb ilovalar yaratish uchun asosiy til.</p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> JS bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('JavaScript')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Python</h2>
+            <p>
+              Sun'iy intelekt, ma'lumotlar tahlili va backend uchun eng mashhur
+              til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Python bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Python')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>PHP</h2>
+            <p>
+              Veb-saytlarning server qismini yaratishda dunyoda eng ko'p
+              tarqalgan til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> PHP bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('PHP')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Java</h2>
+            <p>
+              Katta tizimlar va Android ilovalar uchun mukammal va barqaror til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Java bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Java')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>C++</h2>
+            <p>
+              Yuqori unumdorlikka ega o'yinlar va tizimlar yaratish uchun til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> C++ bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('C++')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Go -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Go (Golang)</h2>
+            <p>
+              Google tomonidan yaratilgan, yuqori tezlikda ishlovchi zamonaviy
+              til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Go bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Go')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+        <!-- Swift -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Swift</h2>
+            <p>
+              iOS va macOS ilovalarini yaratish uchun Apple tomonidan ishlab
+              chiqilgan zamonaviy til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Swift bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Swift')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kotlin -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Kotlin</h2>
+            <p>
+              Android ilovalar ishlab chiqish uchun zamonaviy va xavfsiz
+              dasturlash tili.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Kotlin bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Kotlin')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ruby -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Ruby</h2>
+            <p>
+              Sodda va tushunarli sintaksisga ega, Ruby on Rails freymvorki
+              bilan mashhur til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Ruby bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Ruby')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rust -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Rust</h2>
+            <p>
+              Xotira bilan ishlashda xavfsiz va juda yuqori tezlikda ishlovchi
+              tizimli til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Rust bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Rust')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SQL -->
+        <div class="card">
+          <div class="card-content">
+            <h2>SQL</h2>
+            <p>
+              Ma'lumotlar bazasini boshqarish va ular bilan muloqot qilish uchun
+              standart til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-database"></i> SQL bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('SQL')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- C# -->
+        <div class="card">
+          <div class="card-content">
+            <h2>C#</h2>
+            <p>
+              Microsoft tomonidan yaratilgan, o'yinlar (Unity) va korporativ
+              dasturlar uchun til.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> C# bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('C#')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TypeScript -->
+        <div class="card">
+          <div class="card-content">
+            <h2>TypeScript</h2>
+            <p>
+              JavaScript-ning qat'iy tiplash (typing) qo'shilgan, kengaytirilgan
+              varianti.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> TS bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('TypeScript')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Solidity -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Solidity</h2>
+            <p>
+              Smart-kontraktlar va Blockchain texnologiyalari uchun asosiy
+              dasturlash tili.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-link"></i> Solidity bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Solidity')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+        <!-- React -->
+        <div class="card">
+          <div class="card-content">
+            <h2>React</h2>
+            <p>
+              Foydalanuvchi interfeyslarini yaratish uchun eng mashhur
+              JavaScript kutubxonasi.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-brands fa-react"></i> React bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('React')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vue.js -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Vue.js</h2>
+            <p>
+              Progressiv JavaScript freymvorki, o'rganishga oson va juda
+              samarali.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-brands fa-vuejs"></i> Vue bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Vue.js')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Angular -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Angular</h2>
+            <p>
+              Google tomonidan qo'llab-quvvatlanadigan, yirik korporativ
+              ilovalar uchun platforma.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-brands fa-angular"></i> Angular bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Angular')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node.js -->
+        <div class="card">
+          <div class="card-content">
+            <h2>Node.js</h2>
+            <p>
+              JavaScript-ni server tomonida ishlatish imkonini beruvchi muhit
+              (runtime).
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-brands fa-node-js"></i> Node.js bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Node.js')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Django</h2>
+            <p>
+              Python-da tezkor va xavfsiz backend yaratish uchun "batareyalari
+              ichida" freymvorki.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-code"></i> Django bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Django')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Laravel</h2>
+            <p>
+              PHP dasturchilar uchun eng nafis va kuchli MVC veb-freymvorki.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-brands fa-laravel"></i> Laravel bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Laravel')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Flutter</h2>
+            <p>
+              Bitta kod orqali Android va iOS uchun chiroyli ilovalar yaratish
+              uchun Google-dan UI-kit.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-mobile-screen-button"></i> Flutter bo'yicha
+              savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Flutter')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Spring Boot</h2>
+            <p>
+              Java ekotizimida mikroservislar va murakkab backend tizimlar
+              yaratish uchun eng yaxshi freymvork.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-leaf"></i> Spring bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Spring Boot')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>HTML & CSS</h2>
+            <p>
+              Veb-saytlarning strukturasi va dizaynini yaratish uchun asosiy
+              texnologiyalar.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-layer-group"></i> HTML/CSS savollari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('HTML & CSS')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>React.js</h2>
+            <p>
+              Zamonaviy va tezkor foydalanuvchi interfeyslarini (UI) qurish
+              uchun eng kuchli kutubxona.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-brands fa-react"></i> React bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('React.js')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Next.js</h2>
+            <p>
+              React-ga asoslangan, SSR va optimizatsiya qilingan mukammal
+              veb-platforma freymvorki.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-bolt"></i> Next.js bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Next.js')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Ma'lumotlar Bazasi</h2>
+            <p>
+              SQL va NoSQL bazalar bilan ishlash, ma'lumotlarni xavfsiz saqlash
+              va boshqarish.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-database"></i> DB bo'yicha savollar</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Database')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Veb Xavfsizlik</h2>
+            <p>
+              Veb-ilovalarni kiberhujumlardan himoya qilish va xavfsiz kod
+              yozish asoslari.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-shield-halved"></i> Security savollari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Security')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-content">
+            <h2>DevOps Asoslari</h2>
+            <p>
+              Docker konteynerlashtirish va Kubernetes yordamida loyihalarni
+              boshqarish (Orchestration).
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-box-archive"></i> DevOps savollari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('DevOps')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>System Design</h2>
+            <p>
+              Yuqori yuklamali (High-load) tizimlar arxitekturasini to'g'ri
+              loyihalash va masshtablash.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-diagram-project"></i> Arxitektura
+              darslari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('System Design')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>CI/CD Jarayonlari</h2>
+            <p>
+              Kodlarni avtomatik test qilish va serverga uzluksiz yetkazib
+              berish (Deployment) tizimlari.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-infinity"></i> CI/CD savollari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('CI/CD')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Bulutli Texnologiyalar</h2>
+            <p>
+              AWS, Google Cloud va Azure platformalarida infratuzilmani sozlash
+              va boshqarish.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-cloud"></i> Cloud savollari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Cloud Computing')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h2>Microservices</h2>
+            <p>
+              Katta monolith loyihalarni kichik, mustaqil ishlovchi servislar
+              tizimiga ajratish.
+            </p>
+            <a href="#" class="card-link"
+              ><i class="fa-solid fa-network-wired"></i> Mikroservis darslari</a
+            >
+          </div>
+          <div class="actions">
+            <div class="btn-wrapper">
+              <button class="btn"><i class="fa-solid fa-book-open"></i></button>
+              <span class="tooltip">O'rganish</span>
+            </div>
+            <div class="btn-wrapper">
+              <button class="btn" onclick="share('Microservices')">
+                <i class="fa-solid fa-share-nodes"></i>
+              </button>
+              <span class="tooltip">Uzatish</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section about">
+          <div class="logo">
+            <i class="fa-solid fa-graduation-cap ilxomovv"></i>
+            <h1 class="font-kere footer-logo">UZBDEV</h1>
+          </div>
+          <p>
+            Dasturlashni oson va qiziqarli o'rganing. Biz bilan kelajak kasbini
+            bugun egallang.
+          </p>
+          <div class="socials">
+            <a href="https://t.me/forsaj_1_10qismlar"
+              ><i class="fa-brands fa-telegram"></i
+            ></a>
+            <a href="https://www.instagram.com/1.ilxomovv__"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="https://www.youtube.com/@ilco_13"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-section links">
+          <h3>Foydali havolalar</h3>
+          <ul>
+            <li><a href="../index.html">Bosh Sahifa</a></li>
+            <li><a href="./about.html">Biz haqimizda</a></li>
+            <li><a href="#">Yangiliklar</a></li>
+            <li><a href="#">Test Topshiriqlar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section stats-box">
+          <h3>Statistika</h3>
+          <div class="footer-stat">
+            <div class="online-dot"></div>
+            <span
+              >Hozir saytda: <strong id="online-count">1</strong> kishi</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 UZBDEV | Barcha huquqlar himoyalangan.
+      </div>
+    </footer>
+    <script>
+      function shareContent() {
+        if (navigator.share) {
+          navigator
+            .share({
+              title: "JavaScript o'rganamiz",
+              text: "JavaScript haqida ko'proq ma'lumot oling!",
+              url: window.location.href,
+            })
+            .then(() => {
+              console.log("Muvaffaqiyatli ulashildi");
+            })
+            .catch((error) => {
+              console.log("Xatolik:", error);
+            });
+        } else {
+          alert(
+            "Sizning brauzeringizda 'Share' funksiyasi qo'llab-quvvatlanmaydi. Havola nusxalandi!",
+          );
+        }
+      }
+
+      function searchCards() {
+        let input = document.getElementById("searchInput").value.toLowerCase();
+        let cards = document.getElementsByClassName("card");
+
+        for (let i = 0; i < cards.length; i++) {
+          let title = cards[i].querySelector("h2").innerText.toLowerCase();
+          let description = cards[i].querySelector("p").innerText.toLowerCase();
+
+          if (title.includes(input) || description.includes(input)) {
+            cards[i].style.display = "flex";
+          } else {
+            cards[i].style.display = "none";
+          }
+        }
+      }
+
+      function toggleMenu() {
+        const nav = document.getElementById("navLinks");
+        nav.classList.toggle("active");
+      }
+
+      function share(t) {
+        if (navigator.share) {
+          navigator.share({ title: t, url: window.location.href });
+        } else {
+          alert(t + " havolasi nusxalandi!");
+        }
+      }
+    </script>
+  </body>
+</html>
